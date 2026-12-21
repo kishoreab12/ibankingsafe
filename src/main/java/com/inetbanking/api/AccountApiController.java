@@ -16,7 +16,7 @@ public class AccountApiController {
     private String dbPassword;
 
     @GetMapping(value = "/{accountNo}/balance", produces = { MediaType.TEXT_PLAIN_VALUE })
-    public String getBalance(@PathVariable String accountNo) {
+    public String getBalance(@PathVariable("accountNo") String accountNo) {
         return "username: " + dbUsername + "  password: " + dbPassword;
     }
 }
