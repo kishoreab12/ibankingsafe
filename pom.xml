@@ -98,6 +98,10 @@
 			<plugin>
 				<groupId>org.springframework.boot</groupId>
 				<artifactId>spring-boot-maven-plugin</artifactId>
+        <configuration>
+          <release>17</release>
+          <parameters>true</parameters>
+        </configuration>
 			</plugin>
     </plugins>  
   </build>
